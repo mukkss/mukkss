@@ -3,7 +3,6 @@
   "active": 70,
   "best_week": 33,
   "weekly": [
-    0,
     26,
     6,
     0,
@@ -55,16 +54,10 @@
     0,
     30,
     8,
-    3
+    3,
+    0
   ],
   "weeks": [
-    [
-      {
-        "contributionCount": 0,
-        "date": "2025-12-13",
-        "weekday": 6
-      }
-    ],
     [
       {
         "contributionCount": 7,
@@ -1987,6 +1980,13 @@
         "contributionCount": 0,
         "date": "2026-12-12",
         "weekday": 6
+      }
+    ],
+    [
+      {
+        "contributionCount": 0,
+        "date": "2026-12-13",
+        "weekday": 0
       }
     ]
   ],
