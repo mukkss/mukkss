@@ -60,11 +60,6 @@
   "weeks": [
     [
       {
-        "contributionCount": 0,
-        "date": "2025-12-23",
-        "weekday": 2
-      },
-      {
         "contributionCount": 6,
         "date": "2025-12-24",
         "weekday": 3
@@ -1987,6 +1982,11 @@
         "contributionCount": 0,
         "date": "2026-12-22",
         "weekday": 2
+      },
+      {
+        "contributionCount": 0,
+        "date": "2026-12-23",
+        "weekday": 3
       }
     ]
   ],
