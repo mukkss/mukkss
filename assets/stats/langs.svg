@@ -36,7 +36,7 @@
     </text>
   </g>
   <g clip-path="url(#rl0)">
-    <path d="M116.0 48.0H221.1Q224.1 48.0 224.1 51.0V52.0Q224.1 55.0 221.1 55.0H116.0Z" class="d-f"/>
+    <path d="M116.0 48.0H222.1Q225.1 48.0 225.1 51.0V52.0Q225.1 55.0 222.1 55.0H116.0Z" class="d-f"/>
   </g>
   <g opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="0.34s" dur="0.45s" fill="freeze"/>
